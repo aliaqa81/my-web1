@@ -1,0 +1,55 @@
+@charset "utf-8";
+body{
+	background-image: url("pics/smooth-luminous-ribbed-glass-pastel-holographic-background-with-gradient-waves-stylish-abstract-texture-for-modern-creative-artworks-web-and-print-designs-vector.jpg");
+	
+	
+	
+}
+ header {
+ 	height: 100px;
+	width: 98%;
+	border: solid;
+	border-radius: 10px;
+	border: 2px solid rgba(255,255,255,0.3);
+	background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(50px);
+	position: fixed;
+	float: inherit
+}
+
+main {
+	border: solid;
+    border-radius: 10px;
+	border: 2px solid rgba(255,255,255,0.3);
+	height: 750px;
+	width: 98%;
+	
+	
+}
+footer {
+	height: 100px;
+	border: solid;
+	border-radius: 10px;
+	border: 2px solid rgba(255,255,255,0.3);
+	background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(100px);
+	
+	
+}
+
+.telegram-btn {
+  display: inline-block;
+  background-color: #0088cc; /* رنگ آبی تلگرام */
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.telegram-btn:hover {
+  background-color: #006699; 
+  border-radius: 100px;
+}
